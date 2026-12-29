@@ -7,6 +7,7 @@
 [![GitHub Profile](https://img.shields.io/badge/GitHub-ariomen9670--create-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ariomen9670-create)
 [![Live Sites](https://img.shields.io/badge/Live%20Deployments-5%20%2F%205%20Online-10b981?style=for-the-badge&logo=githubpages&logoColor=white)](#featured-live-projects)
 [![Location](https://img.shields.io/badge/Location-India-38bdf8?style=for-the-badge&logo=googlemaps&logoColor=white)](#about-me)
+[![Profile Views](https://hits.sh/github.com/ariomen9670-create.svg?view=total&style=for-the-badge&label=Profile%20Views&color=4f46e5&labelColor=555555)](https://hits.sh/github.com/ariomen9670-create/)
 
 </div>
 
