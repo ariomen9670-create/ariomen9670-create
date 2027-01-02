@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-label="Lalit Kumar — Web Developer from India building interactive 3D/2D labs, privacy-first web tools, and accessible open-source apps">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="84%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="18%" cy="15%" r="35%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.38"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="960" height="220" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect x="0" y="0" width="960" height="220" fill="url(#bg)"/>
+    <rect x="0" y="0" width="960" height="220" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="960" height="220" fill="url(#glowCyan)"/>
+    <rect x="0" y="0" width="960" height="220" fill="url(#glowIndigo)"/>
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="960" height="3.5" fill="url(#topBar)"/>
+
+    <!-- Minimal geometric orbital emblem (very slow, calm rotation) -->
+    <g transform="translate(808, 112)">
+      <circle r="76" fill="none" stroke="#1e293b" stroke-width="1"/>
+      <circle r="54" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle r="30" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite"/>
+        <circle cx="76" cy="0" r="3.5" fill="#38bdf8" fill-opacity="0.85"/>
+        <circle cx="-54" cy="0" r="2.8" fill="#818cf8" fill-opacity="0.85"/>
+        <circle cx="0" cy="-30" r="2.5" fill="#34d399" fill-opacity="0.9"/>
+      </g>
+      <text x="0" y="7" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="1">&lt;/&gt;</text>
+    </g>
+
+    <!-- Status eyebrow -->
+    <g transform="translate(48, 46)">
+      <rect x="0" y="0" width="218" height="26" rx="13" fill="#0f172a" stroke="#30363d" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.45;1" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="17" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.4">BUILDING ON THE OPEN WEB</text>
+    </g>
+
+    <!-- Name -->
+    <text x="48" y="118" fill="url(#nameGrad)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Lalit Kumar<tspan dx="16" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="500" letter-spacing="0">@ariomen9670-create</tspan></text>
+
+    <!-- Concise tagline -->
+    <text x="48" y="152" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Interactive 3D/2D Web Labs · Privacy-First Tools · Accessible Open Source</text>
+
+    <!-- Subtle highlight chips -->
+    <g transform="translate(48, 174)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="84" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="42" y="16" text-anchor="middle" fill="#38bdf8">WebGL / 3D</text>
+
+      <rect x="94" y="0" width="96" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="142" y="16" text-anchor="middle" fill="#a5b4fc">ES6 &amp; TS</text>
+
+      <rect x="200" y="0" width="110" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="255" y="16" text-anchor="middle" fill="#34d399">WCAG &amp; RTL</text>
+
+      <rect x="320" y="0" width="96" height="24" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="368" y="16" text-anchor="middle" fill="#fbbf24">India 🇮🇳</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="958.5" height="218.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
