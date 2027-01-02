@@ -1,50 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" role="img" aria-label="Portfolio Snapshot: 5/5 Live Deployments, 6 Merged OSS PRs, 15 Browser Utility Tools, 66 Defence Platforms Catalogued">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" role="img" aria-label="Portfolio Snapshot: 9 Total Repositories, 6 Live GitHub Pages Sites, 6 Merged Haqdaar PRs, 66 Defence Platforms Catalogued">
   <defs>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#34d399"/>
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#131c31"/>
-      <stop offset="100%" stop-color="#0d1424"/>
+      <stop offset="0%" stop-color="#161b26"/>
+      <stop offset="100%" stop-color="#0d121d"/>
     </linearGradient>
   </defs>
   <rect x="0.75" y="0.75" width="958.5" height="130.5" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   <rect x="1" y="1" width="958" height="3" rx="2" fill="url(#accent)"/>
 
-  <!-- Tile 1: Live Deployments -->
+  <!-- Tile 1: Total Repos -->
   <g transform="translate(18, 18)">
+    <rect width="219" height="96" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="20" y="28" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">REPOSITORIES</text>
+    <text x="20" y="66" fill="#fbbf24" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" font-weight="700">9</text>
+    <text x="20" y="84" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">8 Public · 1 Private</text>
+  </g>
+
+  <!-- Tile 2: Live Deployments -->
+  <g transform="translate(253, 18)">
     <rect width="219" height="96" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
     <circle cx="24" cy="24" r="4" fill="#34d399">
       <animate attributeName="opacity" values="1;0.45;1" dur="3.2s" repeatCount="indefinite"/>
     </circle>
     <text x="36" y="28" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">LIVE DEPLOYMENTS</text>
-    <text x="20" y="66" fill="#34d399" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" font-weight="700">5 / 5</text>
-    <text x="20" y="84" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">Active on GitHub Pages</text>
+    <text x="20" y="66" fill="#34d399" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" font-weight="700">6</text>
+    <text x="20" y="84" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">Live on GitHub Pages</text>
   </g>
 
-  <!-- Tile 2: Open Source -->
-  <g transform="translate(253, 18)">
+  <!-- Tile 3: Open Source -->
+  <g transform="translate(488, 18)">
     <rect width="219" height="96" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
     <text x="20" y="28" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">OPEN SOURCE (HAQDAAR)</text>
     <text x="20" y="66" fill="#a5b4fc" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" font-weight="700">6</text>
     <text x="20" y="84" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">Merged Pull Requests</text>
   </g>
 
-  <!-- Tile 3: WebTools Hub -->
-  <g transform="translate(488, 18)">
-    <rect width="219" height="96" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
-    <text x="20" y="28" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">WEBTOOLS HUB</text>
-    <text x="20" y="66" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" font-weight="700">15</text>
-    <text x="20" y="84" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">Privacy-First Browser Tools</text>
-  </g>
-
   <!-- Tile 4: Defence Archive -->
   <g transform="translate(723, 18)">
     <rect width="219" height="96" rx="10" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2"/>
     <text x="20" y="28" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600">DEFENCE ARCHIVE</text>
-    <text x="20" y="66" fill="#fbbf24" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" font-weight="700">66</text>
+    <text x="20" y="66" fill="#f87171" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" font-weight="700">66</text>
     <text x="20" y="84" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">Platforms Catalogued</text>
   </g>
 </svg>

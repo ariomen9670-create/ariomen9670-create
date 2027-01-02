@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248" role="img" aria-label="Developer profile card showing role, focus, stack, and open-source highlights">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="248" viewBox="0 0 420 248" role="img" aria-label="Developer profile card showing 9 repositories, 6 live sites, stack, and open-source highlights">
   <defs>
     <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0b1120"/>
+      <stop offset="0%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0b1019"/>
     </linearGradient>
     <clipPath id="termClip">
       <rect x="0" y="0" width="420" height="248" rx="12"/>
@@ -14,24 +14,24 @@
     <!-- Title bar -->
     <rect x="0" y="0" width="420" height="34" fill="#161b22"/>
     <line x1="0" y1="34" x2="420" y2="34" stroke="#30363d" stroke-width="1"/>
-    <circle cx="18" cy="17" r="5" fill="#f87171" fill-opacity="0.85"/>
-    <circle cx="34" cy="17" r="5" fill="#fbbf24" fill-opacity="0.85"/>
-    <circle cx="50" cy="17" r="5" fill="#34d399" fill-opacity="0.85"/>
-    <text x="210" y="21" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">profile.config.ts</text>
+    <circle cx="18" cy="17" r="5" fill="#ef4444" fill-opacity="0.9"/>
+    <circle cx="34" cy="17" r="5" fill="#fbbf24" fill-opacity="0.9"/>
+    <circle cx="50" cy="17" r="5" fill="#34d399" fill-opacity="0.9"/>
+    <text x="210" y="21" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">log-pose.config.ts</text>
 
-    <!-- Clean static code summary with fixed columns (no space-collapse or overlap) -->
+    <!-- Static One Piece-accented config summary -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2">
-      <text x="22" y="66"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> developer = {</tspan></text>
-      <text x="38" y="94" fill="#38bdf8">name</text>
+      <text x="22" y="66"><tspan fill="#f87171">const</tspan><tspan fill="#e2e8f0"> captain = {</tspan></text>
+      <text x="38" y="94" fill="#fbbf24">name</text>
       <text x="96" y="94"><tspan fill="#64748b">: </tspan><tspan fill="#86efac">"Lalit Kumar"</tspan><tspan fill="#64748b">,</tspan></text>
-      <text x="38" y="120" fill="#38bdf8">base</text>
-      <text x="96" y="120"><tspan fill="#64748b">: </tspan><tspan fill="#86efac">"India"</tspan><tspan fill="#64748b">,</tspan></text>
-      <text x="38" y="146" fill="#38bdf8">focus</text>
-      <text x="96" y="146"><tspan fill="#64748b">: </tspan><tspan fill="#fde68a">["WebGL", "Tools", "A11y"]</tspan><tspan fill="#64748b">,</tspan></text>
-      <text x="38" y="172" fill="#38bdf8">live</text>
-      <text x="96" y="172"><tspan fill="#64748b">: </tspan><tspan fill="#34d399">"5 / 5 GitHub Pages"</tspan><tspan fill="#64748b">,</tspan></text>
-      <text x="38" y="198" fill="#38bdf8">ossPRs</text>
-      <text x="96" y="198"><tspan fill="#64748b">: </tspan><tspan fill="#a5b4fc">"6 merged (haqdaar)"</tspan></text>
+      <text x="38" y="120" fill="#fbbf24">repos</text>
+      <text x="96" y="120"><tspan fill="#64748b">: </tspan><tspan fill="#fde68a">"9 (8 public · 1 private)"</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="38" y="146" fill="#fbbf24">live</text>
+      <text x="96" y="146"><tspan fill="#64748b">: </tspan><tspan fill="#34d399">"6 GitHub Pages sites"</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="38" y="172" fill="#fbbf24">ossPRs</text>
+      <text x="96" y="172"><tspan fill="#64748b">: </tspan><tspan fill="#a5b4fc">"6 merged (haqdaar)"</tspan><tspan fill="#64748b">,</tspan></text>
+      <text x="38" y="198" fill="#fbbf24">focus</text>
+      <text x="96" y="198"><tspan fill="#64748b">: </tspan><tspan fill="#38bdf8">["WebGL", "Tools", "A11y"]</tspan></text>
       <text x="22" y="226" fill="#e2e8f0">};</text>
     </g>
   </g>
